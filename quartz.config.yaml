@@ -4,6 +4,7 @@ configuration:
   pageTitle: "Scholia"
   baseUrl: vivienyor.github.io/scholia
   locale: ru-RU
+  enableSPA: false
 
 plugins:
   - source: "@quartz-community/graph"
