@@ -148,8 +148,7 @@ export default (() => {
         const langs = ["All", "RU", "EN", "FR", "ES"];
         document.querySelectorAll(".scholia-filters").forEach(function (bar) {
           const list = document.getElementById(bar.dataset.target);
-          if (!list || bar.dataset.ready === "1") return;
-          bar.dataset.ready = "1";
+          if (!list) return;
           bar.innerHTML = "";
           const items = Array.from(list.querySelectorAll("li[data-lang]"));
           const render = function (active) {
@@ -177,10 +176,11 @@ export default (() => {
         });
       }
       document.addEventListener("nav", initScholiaFilters);
+      document.addEventListener("DOMContentLoaded", initScholiaFilters);
+      initScholiaFilters();
     `,
   }}
 />
-
 
       </head>
     )
