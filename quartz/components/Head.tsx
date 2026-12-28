@@ -140,7 +140,9 @@ export default (() => {
           } else {
             return resource
           }
-        })}
+        })}<meta name="google-site-verification" content="T9Bp74PZgMHcBVr6JeJT_fFRSCcGufefPclNSXk9yjc" />
+
+
       </head>
     )
   }
