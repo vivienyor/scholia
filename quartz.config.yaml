@@ -22,6 +22,6 @@ plugins:
         "VSCI Research": "https://vivienyor.github.io/vsci-research/"
         "VSCI Garden": "https://vivienyor.github.io/VSCI-garden/"
         "Vivien Books": "https://vivienyor.github.io/vivien-books/"
-        "ORCID: 0009-0009-7030-8151": "https://orcid.org/0009-0009-7030-8151"
         "Zenodo Archive": "https://zenodo.org/communities/vivien-yor-analytics/"
-        "© 2026 Vivien Yor • Licensed under CC BY 4.0": "https://creativecommons.org"
+      message: 'ORCID: <a href="https://orcid.org">0009-0009-7030-8151</a> • © 2026–2027 Vivien Yor • Licensed under <a href="https://creativecommons.org">CC BY 4.0</a>'
+
