@@ -8,6 +8,5 @@ title: Lemmata
 
 <ul class="scholia-stream" id="lemmata-stream">
   <li data-lang="RU">29-12-2026 | <strong>RU</strong> | [LEMMATA] | <a href="./2026-12-29-slovo">Сообщение, а не письмо</a></li>
-  <li data-lang="RU">29-12-2026 | <strong>RU</strong> | [LEMMATA] | <a href="./2026-12-29-slovo">Заголовок леммы</a></li>
  <li data-lang="RU">28-12-2026 | <strong>RU</strong> | [LEMMATA] | <a href="./2026-12-28-skholiya">Схолия</a></li>
 </ul>
